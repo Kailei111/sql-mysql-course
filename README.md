@@ -13,7 +13,7 @@
 
 ## 在线访问
 
-课程网站：https://yourusername.github.io/sql-mysql-course/
+课程网站：[https://yourusername.github.io/sql-mysql-course/](https://github.com/Kailei111/sql-mysql-course)
 
 ## 课程结构
 
